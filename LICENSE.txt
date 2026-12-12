@@ -1,0 +1,3 @@
+Copyright 2026 EH KOM · Fragmental Labs. All rights not expressly granted are reserved.
+
+You may download and use this patch free of charge in personal or commercial recordings and performances. You may modify a copy for your own use. Redistribution or sale of the patch, its source files or modified versions requires prior permission. This restriction does not apply to music or audio you make using the patch.

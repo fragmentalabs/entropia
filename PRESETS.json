@@ -1,0 +1,77 @@
+{
+  "version": "0.2.0",
+  "presets": [
+    {
+      "name": "ORIGEN",
+      "key": "D",
+      "memory": 0,
+      "mutation": 0,
+      "distance": 0,
+      "mix": 0,
+      "forget_bias": 0
+    },
+    {
+      "name": "FOSIL",
+      "key": "E",
+      "memory": 95,
+      "mutation": 10,
+      "distance": 75,
+      "mix": 100,
+      "forget_bias": 0
+    },
+    {
+      "name": "AMNESIA",
+      "key": "F",
+      "memory": 10,
+      "mutation": 95,
+      "distance": 80,
+      "mix": 100,
+      "forget_bias": 0.34
+    },
+    {
+      "name": "MUTANTE",
+      "key": "G",
+      "memory": 65,
+      "mutation": 100,
+      "distance": 20,
+      "mix": 100,
+      "forget_bias": -0.12
+    },
+    {
+      "name": "ABISMO",
+      "key": "A",
+      "memory": 80,
+      "mutation": 65,
+      "distance": 100,
+      "mix": 100,
+      "forget_bias": 0.04
+    },
+    {
+      "name": "ESPECTRO",
+      "key": "B",
+      "memory": 40,
+      "mutation": 80,
+      "distance": 50,
+      "mix": 100,
+      "forget_bias": 0.12
+    },
+    {
+      "name": "COLAPSO",
+      "key": "C2",
+      "memory": 90,
+      "mutation": 100,
+      "distance": 100,
+      "mix": 100,
+      "forget_bias": 0.51
+    },
+    {
+      "name": "RESIDUO",
+      "key": "D2",
+      "memory": 30,
+      "mutation": 60,
+      "distance": 90,
+      "mix": 100,
+      "forget_bias": 0.4
+    }
+  ]
+}
